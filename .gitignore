@@ -1,0 +1,114 @@
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+.conda/
+
+# ==============================
+# IDE
+# ==============================
+.idea/
+.vscode/
+
+# ==============================
+# Operating system
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Third-party repositories
+# ==============================
+/third_party/vggt/
+
+# ==============================
+# Model weights
+# ==============================
+/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+
+# ==============================
+# Datasets
+# ==============================
+/data/
+/datasets/
+
+# ==============================
+# Experiment outputs
+# ==============================
+/outputs/
+/server_results/
+/runs/
+/logs/
+/wandb/
+/tensorboard/
+
+# ==============================
+# Point clouds and predictions
+# ==============================
+*.ply
+*.pcd
+*.glb
+*.obj
+*.npy
+*.npz
+
+# ==============================
+# Offline installation packages
+# ==============================
+/offline/
+*.whl
+
+# ==============================
+# Credentials
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials.json
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.log
+*.bak
+*.swp
+~$*
+
+# ==============================
+# Original course materials
+# ==============================
+/VGGT.pdf
+/视觉计算方向实践课程项目*.pptx
+
+# ==============================
+# Local auxiliary files
+# ==============================
+/_extract.py
+/_slides.txt
